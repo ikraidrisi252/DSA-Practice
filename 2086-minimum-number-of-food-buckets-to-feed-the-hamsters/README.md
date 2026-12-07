@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters">2191. Minimum Number of Food Buckets to Feed the Hamsters</a></h2><h3>Medium</h3><hr><p>You are given a <strong>0-indexed</strong> string <code>hamsters</code> where <code>hamsters[i]</code> is either:</p>
+<h2><a href="https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters">2086. Minimum Number of Food Buckets to Feed the Hamsters</a></h2><h3>Medium</h3><hr><p>You are given a <strong>0-indexed</strong> string <code>hamsters</code> where <code>hamsters[i]</code> is either:</p>
 
 <ul>
 	<li><code>&#39;H&#39;</code> indicating that there is a hamster at index <code>i</code>, or</li>
