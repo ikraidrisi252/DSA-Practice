@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/count-fertile-pyramids-in-a-land">2193. Count Fertile Pyramids in a Land</a></h2><h3>Hard</h3><hr><p>A farmer has a <strong>rectangular grid</strong> of land with <code>m</code> rows and <code>n</code> columns that can be divided into unit cells. Each cell is either <strong>fertile</strong> (represented by a <code>1</code>) or <strong>barren</strong> (represented by a <code>0</code>). All cells outside the grid are considered barren.</p>
+<h2><a href="https://leetcode.com/problems/count-fertile-pyramids-in-a-land">2088. Count Fertile Pyramids in a Land</a></h2><h3>Hard</h3><hr><p>A farmer has a <strong>rectangular grid</strong> of land with <code>m</code> rows and <code>n</code> columns that can be divided into unit cells. Each cell is either <strong>fertile</strong> (represented by a <code>1</code>) or <strong>barren</strong> (represented by a <code>0</code>). All cells outside the grid are considered barren.</p>
 
 <p>A <strong>pyramidal plot</strong> of land can be defined as a set of cells with the following criteria:</p>
 
