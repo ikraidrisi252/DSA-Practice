@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element">4098. Longest Non-Decreasing Subarray After Replacing at Most One Element</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code>.</p>
+<h2><a href="https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element">3738. Longest Non-Decreasing Subarray After Replacing at Most One Element</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code>.</p>
 
 <p>You are allowed to replace <strong>at most</strong> one element in the array with any other integer value of your choice.</p>
 
