@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element">4230. Longest Arithmetic Sequence After Changing At Most One Element</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code>.</p>
+<h2><a href="https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element">3872. Longest Arithmetic Sequence After Changing At Most One Element</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code>.</p>
 
 <p>A <span data-keyword="subarray">subarray</span> is <strong>arithmetic</strong> if the difference between consecutive elements in the subarray is constant.</p>
 
