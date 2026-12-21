@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings">2184. Check if an Original String Exists Given Two Encoded Strings</a></h2><h3>Hard</h3><hr><p>An original string, consisting of lowercase English letters, can be encoded by the following steps:</p>
+<h2><a href="https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings">2060. Check if an Original String Exists Given Two Encoded Strings</a></h2><h3>Hard</h3><hr><p>An original string, consisting of lowercase English letters, can be encoded by the following steps:</p>
 
 <ul>
 	<li>Arbitrarily <strong>split</strong> it into a <strong>sequence</strong> of some number of <strong>non-empty</strong> substrings.</li>
