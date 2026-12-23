@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/total-appeal-of-a-string">2340. Total Appeal of A String</a></h2><h3>Hard</h3><hr><p>The <b>appeal</b> of a string is the number of <strong>distinct</strong> characters found in the string.</p>
+<h2><a href="https://leetcode.com/problems/total-appeal-of-a-string">2262. Total Appeal of A String</a></h2><h3>Hard</h3><hr><p>The <b>appeal</b> of a string is the number of <strong>distinct</strong> characters found in the string.</p>
 
 <ul>
 	<li>For example, the appeal of <code>&quot;abbca&quot;</code> is <code>3</code> because it has <code>3</code> distinct characters: <code>&#39;a&#39;</code>, <code>&#39;b&#39;</code>, and <code>&#39;c&#39;</code>.</li>
