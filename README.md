@@ -521,6 +521,7 @@ You can find my coding practice on my LeetCode profile.
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/ikraidrisi252/DSA-Practice/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/ikraidrisi252/DSA-Practice/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/ikraidrisi252/DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ikraidrisi252/DSA-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ikraidrisi252/DSA-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -815,4 +816,8 @@ You can find my coding practice on my LeetCode profile.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/ikraidrisi252/DSA-Practice/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ikraidrisi252/DSA-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
